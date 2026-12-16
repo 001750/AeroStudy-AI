@@ -29,7 +29,7 @@ def generate(prompt, text):
         st.error("Gemini API key is missing. Add GEMINI_API_KEY to .streamlit/secrets.toml.")
         return None
     client = genai.Client(api_key=key)
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+   model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     response = client.models.generate_content(
         model=model,
         contents=f"STUDENT REQUEST:\n{prompt}\n\nUPLOADED DOCUMENT:\n{text[:45000]}",
