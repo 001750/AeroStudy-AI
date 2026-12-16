@@ -23,13 +23,13 @@ def extract_pdf(file):
         for i, page in enumerate(reader.pages, start=1)
     ).strip()
 
-def generate(prompt, text):
+def generate(prompt,text):
     key = get_key()
     if not key:
         st.error("Gemini API key is missing. Add GEMINI_API_KEY to .streamlit/secrets.toml.")
         return None
     client = genai.Client(api_key=key)
-   model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")    
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")    
     response = client.models.generate_content(
         model=model,
         contents=f"STUDENT REQUEST:\n{prompt}\n\nUPLOADED DOCUMENT:\n{text[:45000]}",
