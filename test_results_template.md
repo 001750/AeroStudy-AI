@@ -18,6 +18,6 @@ PDF used: Gas Dynamics Notes.pdf
 ## Improvement experiment
 Baseline prompt: Create study notes from the uploaded PDF.__
 Improved prompt: Create structured revision notes with headings, definitions and document-supported equations.
-Baseline score: 10 / 10
-Improved score: 10 / 10
+Baseline score: 8 / 8
+Improved score: 8 / 8
 Observed difference and remaining errors: Both prompts generated accurate results based on the uploaded PDF. The improved prompt produced more structured notes with clear headings, definitions and equations. No errors were observed during this comparison.
